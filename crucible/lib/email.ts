@@ -1,6 +1,17 @@
 import { Resend } from "resend";
 
-const resend = new Resend(process.env.RESEND_API_KEY);
+const mockEmailClient = {
+  emails: {
+    send: async (payload: unknown) => {
+      console.log("[EMAIL MOCK] Would send email:", JSON.stringify(payload, null, 2));
+      return { data: { id: "mock-email-id" }, error: null };
+    },
+  },
+};
+
+const resend = process.env.RESEND_API_KEY
+  ? new Resend(process.env.RESEND_API_KEY)
+  : (mockEmailClient as unknown as Resend);
 
 const FROM_EMAIL = process.env.EMAIL_FROM ?? "noreply@crucible.app";
 const APP_NAME = "Crucible";

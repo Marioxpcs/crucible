@@ -6,7 +6,10 @@
       "Bash(npx prisma init --datasource-provider postgresql)",
       "Bash(npm install -D ts-node --legacy-peer-deps)",
       "Bash(npx prisma generate)",
-      "Bash(npm install -D dotenv --legacy-peer-deps)"
+      "Bash(npm install -D dotenv --legacy-peer-deps)",
+      "Bash(npm install nodemailer)",
+      "Bash(npm install @prisma/adapter-pg pg)",
+      "Bash(npm install --save-dev @types/pg)"
     ]
   }
 }
