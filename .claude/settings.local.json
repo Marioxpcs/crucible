@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install prisma @prisma/client next-auth @auth/prisma-adapter stripe resend zod --legacy-peer-deps)",
+      "Bash(npm install -D @types/nodemailer --legacy-peer-deps)",
+      "Bash(npx prisma init --datasource-provider postgresql)",
+      "Bash(npm install -D ts-node --legacy-peer-deps)",
+      "Bash(npx prisma generate)",
+      "Bash(npm install -D dotenv --legacy-peer-deps)"
+    ]
+  }
+}
